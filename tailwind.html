@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Keefer Law Firm</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            redMain: '#9d0000',
+            redDark: '#6b0000',
+            redBtn1: '#b30000',
+            redBtn2: '#7d0000'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-[#eaeaea] font-[Arial,Helvetica,sans-serif]">
+
+<div class="max-w-[1200px] mx-auto bg-white">
+
+  <!-- HEADER (BACKGROUND IMAGE ONLY) -->
+  <header class="min-h-[120px] bg-[url('keefer/design.jpg')] bg-top bg-no-repeat bg-cover"></header>
+
+  <!-- NAV -->
+  <nav class="bg-gradient-to-b from-redMain to-redDark py-3 text-center">
+    <a class="text-white mx-4 font-bold text-sm">HOME</a>
+    <a class="text-white mx-4 font-bold text-sm">BIOGRAPHY</a>
+    <a class="text-white mx-4 font-bold text-sm">BLOG</a>
+    <a class="text-white mx-4 font-bold text-sm">AREAS WE SERVE</a>
+    <a class="text-white mx-4 font-bold text-sm">LIBRARY</a>
+    <a class="text-white mx-4 font-bold text-sm">CONTACT</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="flex gap-6 p-6 max-[992px]:flex-col">
+
+    <div class="w-[55%] max-[992px]:w-full">
+      <img src="keefer/gurantee_banner.gif" class="max-w-full">
+    </div>
+
+    <div class="w-[45%] bg-[url('keefer/form_bg.jpg')] bg-cover bg-center p-5 relative max-[992px]:w-full">
+      <h3 class="font-bold">QUESTIONS?</h3>
+      <p><strong>Have a Question</strong> About Your Case?</p>
+
+      <label>NAME:</label>
+      <input class="w-full mb-2 p-1.5">
+
+      <label>EMAIL:</label>
+      <input class="w-full mb-2 p-1.5">
+
+      <label>PHONE:</label>
+      <input class="w-full mb-2 p-1.5">
+
+      <textarea class="w-full mb-2 p-1.5" placeholder="Tell us about your case here..."></textarea>
+
+      <div class="flex justify-between items-center">
+        <span class="text-sm">100% Privacy Guaranteed</span>
+        <button class="bg-[#a40000] text-white px-4 py-2 flex items-center gap-2">
+          Ask Us About Your Case
+          <img src="keefer/order_icon.gif">
+        </button>
+      </div>
+
+      <img src="keefer/confidential.png" class="absolute bottom-2 left-2">
+    </div>
+  </section>
+
+  <img src="keefer/hr_shadow.png" class="w-full block">
+
+  <!-- FEATURE ROW -->
+  <section class="grid grid-cols-4 gap-5 p-6 max-[992px]:grid-cols-1">
+
+    <!-- CARD -->
+    <div class="border border-gray-300 p-5 flex justify-between items-center h-[160px] max-[992px]:h-auto">
+      <div class="max-w-[65%]">
+        <h3 class="text-lg font-bold">CHARGED WITH DUI?</h3>
+        <h4 class="text-sm text-redMain">FREE CASE EVALUATION</h4>
+        <p class="text-sm text-[#444]">Being charged with a DUI can be scary. Get the help you deserve.</p>
+        <a class="inline-block mt-2 bg-gradient-to-b from-redBtn1 to-redBtn2 text-white px-4 py-1.5 text-xs font-bold border border-[#5c0000]">
+          CLICK HERE ▶
+        </a>
+      </div>
+      <img src="keefer/paste_board.gif" class="w-20">
+    </div>
+
+    <!-- REPEAT -->
+    <div class="border border-gray-300 p-5 flex justify-between items-center h-[160px] max-[992px]:h-auto">
+      <div class="max-w-[65%]">
+        <h3 class="text-lg font-bold">LAW BLOG</h3>
+        <p class="text-sm text-[#444]">Learn more about<br>Virginia Traffic Laws.</p>
+        <a class="inline-block mt-2 bg-gradient-to-b from-redBtn1 to-redBtn2 text-white px-4 py-1.5 text-xs font-bold border border-[#5c0000]">
+          CLICK HERE ▶
+        </a>
+      </div>
+      <img src="keefer/looo.png" class="w-20">
+    </div>
+
+    <div class="border border-gray-300 p-5 flex justify-between items-center h-[160px] max-[992px]:h-auto">
+      <div class="max-w-[65%]">
+        <h3 class="text-lg font-bold">CASE RESULTS</h3>
+        <p class="text-sm text-[#444]">See how we help our clients.</p>
+        <a class="inline-block mt-2 bg-gradient-to-b from-redBtn1 to-redBtn2 text-white px-4 py-1.5 text-xs font-bold border border-[#5c0000]">
+          CLICK HERE ▶
+        </a>
+      </div>
+      <img src="keefer/avo_rating_large.gif" class="w-20">
+    </div>
+
+    <div class="border border-gray-300 p-5 flex justify-between items-center h-[160px] max-[992px]:h-auto">
+      <div class="max-w-[65%]">
+        <h3 class="text-lg font-bold">CERTIFICATES &<br>CREDENTIALS</h3>
+        <p class="text-sm text-[#444]">Keefer Law Firm has protected the rights of Virginians for over 30 years.</p>
+        <a class="inline-block mt-2 bg-gradient-to-b from-redBtn1 to-redBtn2 text-white px-4 py-1.5 text-xs font-bold border border-[#5c0000]">
+          LEARN MORE ▶
+        </a>
+      </div>
+      <img src="keefer/national_college_large.gif" class="w-20">
+    </div>
+
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <section class="grid grid-cols-[25%_50%_25%] gap-8 p-6 max-[992px]:grid-cols-1">
+
+    <!-- LEFT -->
+    <aside>
+      <h4 class="text-base font-bold mb-2">PRACTICE AREAS</h4>
+
+      <div class="bg-gradient-to-b from-[#8f8f8f] to-[#6f6f6f] border-l-4 border-redMain text-white px-3 py-3 flex justify-between text-sm mb-2">
+        DUI & DWI <span class="text-xs">LEARN MORE</span>
+      </div>
+
+      <div class="bg-gradient-to-b from-[#7a7a7a] to-[#5f5f5f] border-l-4 border-redMain text-white px-3 py-3 flex justify-between text-sm mb-2">
+        RECKLESS DRIVING <span class="text-xs">LEARN MORE</span>
+      </div>
+
+      <div class="bg-gradient-to-b from-[#8f8f8f] to-[#6f6f6f] border-l-4 border-redMain text-white px-3 py-3 flex justify-between text-sm mb-2">
+        SPEEDING TICKETS <span class="text-xs">LEARN MORE</span>
+      </div>
+
+      <p class="mt-4 text-sm text-[#555]">
+        <strong class="text-redMain">LEARN</strong> MORE ABOUT
+      </p>
+
+      <p class="mt-4 text-sm uppercase tracking-widest text-[#cfcfcf] leading-relaxed">
+        MENU<br>AREA<br>HERE
+      </p>
+    </aside>
+
+    <!-- CENTER -->
+    <main>
+      <h1 class="text-2xl mb-2">PAGE TITLE HERE</h1>
+      <p class="text-sm text-[#444] mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p class="text-sm text-[#444]">Sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+    </main>
+
+    <!-- RIGHT -->
+    <aside class="flex flex-col gap-5 font-[Georgia,'Times New Roman',serif]">
+
+      <div>
+        <h4 class="font-bold">CLIENT <span class="text-redMain">TESTIMONIALS</span></h4>
+        <p class="text-sm">Read what others say<br>about Keefer Law Firm.</p>
+        <a class="inline-block mt-2 bg-gradient-to-b from-redBtn1 to-redBtn2 text-white px-4 py-1.5 text-xs font-bold border border-[#5c0000]">
+          CLICK HERE ▶
+        </a>
+      </div>
+
+      <div class="text-center">
+        <img src="keefer/avo_rating_large.gif" class="mx-auto mb-4">
+        <img src="keefer/national_college_large.gif" class="mx-auto">
+      </div>
+
+      <div class="text-center">
+        <div class="w-4/5 h-px bg-gray-300 mx-auto mb-2"></div>
+        <h5 class="font-bold text-sm mb-2">FOLLOW US</h5>
+        <div class="flex justify-center gap-3">
+          <img src="keefer/fb_icon.gif">
+          <img src="keefer/google_icon.gif">
+          <img src="keefer/twitter_icon.gif">
+          <img src="keefer/linked_icon.gif">
+        </div>
+      </div>
+
+    </aside>
+
+  </section>
+
+</div>
+
+</body>
+</html>

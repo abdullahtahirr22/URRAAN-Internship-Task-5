@@ -1,0 +1,365 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #eaeaea;
+}
+
+.wrapper {
+  width: 1200px;
+  margin: auto;
+  background: #fff;
+}
+
+/* ================= HEADER (BACKGROUND IMAGE) ================= */
+.top {
+  background: url("keefer/design.jpg") center top no-repeat;
+  background-size: cover;
+  min-height: 120px;
+}
+
+/* LOGO & CALL */
+.logo {
+  height: 60px;
+}
+
+.call {
+  text-align: right;
+}
+
+.call h2 {
+  font-size: 28px;
+}
+
+/* ================= NAV ================= */
+.nav {
+  background: linear-gradient(#9d0000, #6b0000);
+  padding: 12px;
+  text-align: center;
+}
+
+.nav a {
+  color: #fff;
+  margin: 0 15px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  display: flex;
+  padding: 25px;
+  gap: 25px;
+}
+
+.hero-left {
+  width: 55%;
+}
+
+.hero-left img {
+  max-width: 100%;
+}
+
+.hero-right {
+  width: 45%;
+  background: url("keefer/form_bg.jpg") center/cover;
+  padding: 20px;
+  position: relative;
+}
+
+.hero-right input,
+.hero-right textarea {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 6px;
+}
+
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-right button {
+  background: #a40000;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.confidential {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+}
+
+/* SHADOW DIVIDER */
+.divider {
+  width: 100%;
+  display: block;
+}
+
+/* ================= FEATURE ROW ================= */
+.feature-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 25px;
+}
+
+.feature-card {
+  border: 1px solid #ddd;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 160px;
+  background: #fff;
+}
+
+.feature-text {
+  max-width: 65%;
+}
+
+.feature-text h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.feature-text h4 {
+  font-size: 14px;
+  color: #9d0000;
+  margin-bottom: 6px;
+}
+
+.feature-text p {
+  font-size: 13px;
+  color: #444;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.feature-btn {
+  display: inline-block;
+  background: linear-gradient(#b30000, #7d0000);
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 1px solid #5c0000;
+}
+
+.feature-btn::after {
+  content: " ▶";
+  font-size: 10px;
+}
+
+.feature-img {
+  width: 80px;
+}
+
+/* ================= MAIN THREE COLUMNS ================= */
+.main-row {
+  display: grid;
+  grid-template-columns: 25% 50% 25%;
+  gap: 30px;
+  padding: 30px 25px;
+  align-items: start;
+}
+
+/* LEFT COLUMN */
+.practice-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.practice-item {
+  background: linear-gradient(#8f8f8f, #6f6f6f);
+  border-left: 6px solid #9d0000;
+  color: #fff;
+  padding: 12px 10px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.practice-item em {
+  font-style: normal;
+  font-size: 11px;
+}
+
+.practice-item.active {
+  background: linear-gradient(#7a7a7a, #5f5f5f);
+}
+
+.learn-more {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.learn-more strong {
+  color: #9d0000;
+}
+
+.menu-area {
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #cfcfcf;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* CENTER COLUMN */
+.center-col h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.center-col p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* RIGHT COLUMN */
+.right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.side-block h4 {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.side-block h4 span {
+  color: #9d0000;
+}
+
+.side-block p {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.side-btn {
+  display: inline-block;
+  margin-top: 6px;
+  background: linear-gradient(#b30000, #7d0000);
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 1px solid #5c0000;
+}
+
+.side-btn::after {
+  content: " ▶";
+  font-size: 10px;
+}
+
+/* BADGES */
+.badges {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.badges img {
+  display: block;
+  margin: 15px auto;
+  max-width: 120px;
+}
+
+/* FOLLOW US */
+.follow-us {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.follow-divider {
+  width: 80%;
+  height: 1px;
+  background: #cfcfcf;
+  margin: 0 auto 10px;
+}
+
+.follow-us h5 {
+  font-size: 15px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.follow-icons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 992px) {
+  .wrapper {
+    width: 100%;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .feature-row {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    height: auto;
+  }
+
+  .main-row {
+    grid-template-columns: 1fr;
+  }
+}
+/* === FORCE RIGHT COLUMN TO SHOW FOLLOW ICONS === */
+.right-col {
+  align-self: stretch;
+  min-height: 100%;
+}
+
+/* FORCE FOLLOW US ICONS TO RENDER */
+.follow-us {
+  display: block;
+  width: 100%;
+  margin-top: 40px;
+}
+
+.follow-icons {
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.follow-icons img {
+  display: inline-block !important;
+  width: auto;
+  height: auto;
+  opacity: 1;
+  visibility: visible;
+}
